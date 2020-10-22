@@ -4,4 +4,4 @@
 
 [1. Grupo de trabajo](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Grupo-de-trabajo)
 
-[2. Mecanicas/_Gameplay_]()
+[2. Mecánicas/_Gameplay_]()
