@@ -1,1 +1,2 @@
-[1. Index](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Index)
+[Index](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Index)
+[1. Grupo de trabajo](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Grupo-de-trabajo)
