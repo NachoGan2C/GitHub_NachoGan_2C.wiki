@@ -6,3 +6,4 @@ Pasan los meses y los suministros escasean; las rutas de comercio, ya inexistent
 Estalla el conflicto, Saul se esconde mientras todos aquellos que conoce y aprecia se matan unos a otros con tal de procurar su propia supervivencia.
 
 Una vez terminado todo, los monstruos acuden por el olor de sangre, Saul oye una voz en su cabeza que le pide hacer justicia...
+
