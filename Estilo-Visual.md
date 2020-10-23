@@ -1,6 +1,6 @@
 _**God's Choice**_ tendrá un apartado artístico en _pixel art_ de una resolución media/alta aportándole un falso efecto de 3D.
 ***
-_God's Choice will have an artistic section in pixel art of a medium/high resolution giving it a false 3D effect._
+_**God's Choice** will have an artistic section in pixel art of a medium/high resolution giving it a false 3D effect._
 
 # _Visual Concept_
 ![](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/Wikisource/Moodboard_Visual.jpg)
