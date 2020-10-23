@@ -13,3 +13,7 @@ Turn-based RPG with skill-based combat limited by a cost and number of possible 
 
 ![Baten Kaitos](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/RPG_02.jpg)
 [Baten Kaitos](https://www.youtube.com/watch?v=8wo0oeJeWdY&ab_channel=JinKisaragi)
+
+# Diagrama de flujo
+![](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/Diagrama_Flujo.png)
+
