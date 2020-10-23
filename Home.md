@@ -1,5 +1,5 @@
 # GOD'S CHOICE
-![](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/Mockup_Title.png)
+![](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/Wikisource/Mockup_Title.png)
 
 Saul vive en una tranquila aldea a las afueras del reino, el reino vecino inicia una guerra por recursos, los hombres son reclutados al frente, suben los impuestos y cuanto más se alarga la guerra peor está la situación del pueblo.
 
