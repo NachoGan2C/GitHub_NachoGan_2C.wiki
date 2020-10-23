@@ -8,5 +8,7 @@ Turn-based RPG with skill-based combat limited by a cost and number of possible 
 [Darkest Dungeon](https://store.steampowered.com/app/262060/Darkest_Dungeon/?gclid=CjwKCAjw_sn8BRBrEiwAnUGJDlBJeE8nu_oi8DguJgAN8phLe__Vsha6FHGM6fk4VjQd8TuYLsZEdRoC7vcQAvD_BwE)
 
 ![Slay the Spire](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/RPG_03.jpg)
+[Slay the Spire](https://store.steampowered.com/app/646570/Slay_the_Spire/)
 
 ![Baten Kaitos](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/RPG_02.jpg)
+[Baten Kaitos](https://www.youtube.com/watch?v=8wo0oeJeWdY&ab_channel=JinKisaragi)
