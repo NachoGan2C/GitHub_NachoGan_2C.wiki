@@ -1,4 +1,4 @@
-![Logo](https://drive.google.com/file/d/1t2vA6Xby6oFrmk5lv_6bxBOLGuym94v7/view?usp=sharing)
+![Acid Drops](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/Logo_Studio.png)
 ## **Roles**
 * **_Game Designer:_** Raúl Herrera.
 * **Arte 2D:** Óscar Lleixà & Nacho Gan.
