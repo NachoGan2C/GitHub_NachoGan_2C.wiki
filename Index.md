@@ -2,7 +2,7 @@
 > Roles
 
 > Metodología
-2. Mecánicas/_Gameplay_
+[2. Mecánicas/_Gameplay_](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Mec%C3%A1nicas-Gameplay)
 > Genero
 
 > Diagrama de flujo
