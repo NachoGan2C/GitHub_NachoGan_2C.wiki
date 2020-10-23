@@ -6,6 +6,6 @@ Turn-based RPG with skill-based combat limited by a cost and number of possible 
 
 ![Darkest Dungeon](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/RPG_01.jpg)
 
-![Slay the Spire]
+![Slay the Spire](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/RPG_03.jpg)
 
 ![Baten Kaitos](https://github.com/NachoGan2C/GitHub_NachoGan_2C/blob/main/WikiImages/RPG_02.jpg)
