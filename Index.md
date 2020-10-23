@@ -8,7 +8,7 @@
 
 > Diagrama de flujo
 
-3. Estilo visual
+[3. Estilo visual](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Estilo-Visual)
 > _Visual Concept_
 
 > _Moodboard Characters_
