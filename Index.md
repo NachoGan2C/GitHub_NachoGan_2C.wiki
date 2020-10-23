@@ -11,9 +11,9 @@
 [3. Estilo visual](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Estilo-Visual)
 > _Visual Concept_
 
-> _Moodboard Characters_
+> _Moodboard Characters/Enemies_
 
-> _Moodboard Enemies_
+> _Moodboard Props_
 
 > _Moodboard Environment_
 
