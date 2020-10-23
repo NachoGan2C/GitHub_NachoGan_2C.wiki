@@ -9,4 +9,14 @@ Estalla el conflicto, Saul se esconde mientras todos aquellos que conoce y aprec
 
 Una vez terminado todo, los monstruos acuden por el olor de sangre, Saul oye una voz en su cabeza que le pide hacer justicia...
 
+***
+
+Saul lives in a quiet village on the outskirts of the kingdom, the neighboring kingdom starts a war for resources, men are recruited to the front, taxes are raised and the longer the war goes on, the worse the situation of the people is.
+
+Months pass by and supplies are scarce; trade routes are non-existent because of the consumption of resources by the war. Suspicions begin, the lack of trust grows, lifelong friends begin to reproach each other for hiding food, the village ends up falling prey to despair and hunger.
+
+Conflict breaks out, Saul hides while everyone he knows and loves kills each other in order to survive.
+
+Once everything is over, the monsters come for the smell of blood, Saul hears a voice in his head asking him to do justice?
+
 [Index](https://github.com/NachoGan2C/GitHub_NachoGan_2C/wiki/Index)
